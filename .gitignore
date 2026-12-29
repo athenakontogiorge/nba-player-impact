@@ -1,0 +1,11 @@
+# Player data file: source and license not confirmed, so it is not redistributed
+data/nba_dailyleaders_full.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
